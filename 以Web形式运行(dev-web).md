@@ -14,3 +14,5 @@ pip install -r requirements.txt
 ```
 python3 web.py
 ```
+
+web 默认500端口启动， 可以在**multi_v2ray.conf**配置文件里修改
