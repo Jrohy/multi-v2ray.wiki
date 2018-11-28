@@ -5,7 +5,8 @@
    v2ray restart              重启 V2Ray
    v2ray status               查看 V2Ray 运行状态
    v2ray log                  查看 V2Ray 运行日志
-   v2ray update               更新 V2Ray
+   v2ray update               更新 V2Ray 到最新Release版本
+   v2ray update [version]     更新 V2Ray 到特定版本
    v2ray update.sh            更新 multi-v2ray脚本
    v2ray add                  新增mkcp + 随机一种 (srtp | wechat-video | utp) header伪装的端口(Group)
    v2ray add [wechat|utp|srtp|dtls|wireguard|socks|mtproto|ss]     新增一种协议的组，端口随机,如 v2ray add utp 为新增utp协议
