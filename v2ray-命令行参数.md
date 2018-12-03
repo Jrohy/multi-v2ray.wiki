@@ -1,5 +1,6 @@
 ```bash
    v2ray -h                   查看帮助
+   v2ray -v                   查看版本信息
    v2ray start                启动 V2Ray
    v2ray stop                 停止 V2Ray
    v2ray restart              重启 V2Ray
