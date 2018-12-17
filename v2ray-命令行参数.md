@@ -18,6 +18,6 @@
    v2ray tls                  修改tls
    v2ray tfo                  修改tcpFastOpen
    v2ray stream               修改传输协议
-   v2ray stats                流量统计
+   v2ray stats                iptables流量统计
    v2ray clean                清理日志
 ```
