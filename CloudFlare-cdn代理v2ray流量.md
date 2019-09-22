@@ -1,7 +1,7 @@
 ### 准备工作
 准备域名和vps, 注册好cloudflare
 
-### 更改cloudflare nameservers
+### 更改cloudflare nameserver
 登录cloudflare，添加site, 填上准备好的域名, 然后去域名注册商里将domain的nameserver改为Cloudflare的nameserver, 让域名解析由cloudflare来接管。真正切换可能需要点时间(不超过24h)
 
 ### 添加vps ip
