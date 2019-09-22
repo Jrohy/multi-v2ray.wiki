@@ -12,7 +12,9 @@
 ```
 source <(curl -sL https://git.io/fNgqx) --zh
 ```
-运行完后,输入 `v2ray cdn`, 选择80端口(也可以选443端口,亦即开启tls+ws,会有证书生成,80端口就不用证书), 输入走cdn的域名,更改完生成vmess字符串。可以新建多个端口,同时开启走80端口和443端口的cdn流量
+运行完后,输入 `v2ray cdn`, 选择80端口(也可以选443端口,亦即开启tls+ws,会有证书生成,80端口就不用证书), 输入走cdn的域名,更改完生成vmess字符串。
+
+可以运行`v2ray add`建多个端口, 然后`v2ray cdn`再切换为cdn 来同时代理80端口和443端口的CloudClare cdn流量
 
 ### 开启cloudclare流量代理
 去cloudclare dns设置里将云朵点亮, 变为Proxied状态, 开启cloudclare流量代理
