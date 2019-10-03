@@ -17,4 +17,4 @@ source <(curl -sL https://git.io/fNgqx) --zh
 可以运行`v2ray add`建多个端口, 然后`v2ray cdn`再切换为cdn 来同时代理80端口和443端口的CloudFlare cdn流量
 
 ### 开启cloudflare流量代理
-去cloudflare dns设置里将云朵点亮, 变为Proxied状态, 开启cloudflare流量代理。如果是443端口，SSL状态务必设置为**FULL**
+去cloudflare dns设置里将云朵点亮, 变为Proxied状态, 开启cloudflare流量代理。
