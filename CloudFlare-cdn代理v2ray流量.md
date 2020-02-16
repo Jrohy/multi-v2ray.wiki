@@ -14,7 +14,7 @@ source <(curl -sL https://git.io/fNgqx) --zh
 ```
 运行完后,输入 `v2ray cdn`, 输入走cdn的域名, 选择cdn代理的端口和证书生成方式, 最后生成vmess字符串。
 
-可以运行`v2ray add`建多个端口, 然后`v2ray cdn`再切换为cdn 来同时代理多个CloudFlare cdn流量
+可以运行`v2ray add`建多个端口, 然后`v2ray cdn`再切换为cdn 来同时代理多个端口的cdn流量
 
 ### 开启cloudflare流量代理
 去cloudflare dns设置里将云朵点亮, 变为Proxied状态, 开启cloudflare流量代理.
