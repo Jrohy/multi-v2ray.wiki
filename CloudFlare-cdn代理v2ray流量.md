@@ -5,16 +5,16 @@
 登录cloudflare，添加site, 填上准备好的域名, 然后去域名注册商里将domain的nameserver改为Cloudflare的nameserver, 让域名解析由cloudflare来接管。真正切换可能需要点时间(不超过24h)
 
 ### 添加vps ip
-切换为Cloudflare的nameserver后，去Cloudflare的dns设置里添加vps ip, 注意目前Proxy status为DNS only状态(主要是让开启tls申请证书时让域名真正解析到vps ip 而不是cloudflare代理的ip, 才能成功申请到证书。使用http的cdn代理可以不用管这个)
+切换为Cloudflare的nameserver后，去Cloudflare的dns设置里添加vps ip, 注意目前Proxy status为DNS only状态(主要是让开启tls申请证书时让域名真正解析到vps ip 而不是cloudflare代理的ip, 才能成功申请到证书。)
 
 ### 安装v2ray
 登录vps，运行脚本安装v2ray:  
 ```
 source <(curl -sL https://git.io/fNgqx) --zh
 ```
-运行完后,输入 `v2ray cdn`, 选择http的端口或者https的cdn, 输入走cdn的域名,更改完生成vmess字符串。
+运行完后,输入 `v2ray cdn`, 输入走cdn的域名, 输入cdn代理的端口和证书生成方式, 最后生成vmess字符串。
 
-可以运行`v2ray add`建多个端口, 然后`v2ray cdn`再切换为cdn 来同时代理的CloudFlare cdn流量
+可以运行`v2ray add`建多个端口, 然后`v2ray cdn`再切换为cdn 来同时代理多个CloudFlare cdn流量
 
 ### 开启cloudflare流量代理
-去cloudflare dns设置里将云朵点亮, 变为Proxied状态, 开启cloudflare流量代理。如果是https的cdn端口，SSL状态务必设置为**FULL**
+去cloudflare dns设置里将云朵点亮, 变为Proxied状态, 开启cloudflare流量代理.
