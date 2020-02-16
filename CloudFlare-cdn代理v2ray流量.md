@@ -12,7 +12,7 @@
 ```
 source <(curl -sL https://git.io/fNgqx) --zh
 ```
-运行完后,输入 `v2ray cdn`, 输入走cdn的域名, 输入cdn代理的端口和证书生成方式, 最后生成vmess字符串。
+运行完后,输入 `v2ray cdn`, 输入走cdn的域名, 选择cdn代理的端口和证书生成方式, 最后生成vmess字符串。
 
 可以运行`v2ray add`建多个端口, 然后`v2ray cdn`再切换为cdn 来同时代理多个CloudFlare cdn流量
 
