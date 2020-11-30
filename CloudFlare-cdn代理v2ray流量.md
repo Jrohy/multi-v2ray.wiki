@@ -12,7 +12,7 @@
 ```
 source <(curl -sL https://multi.netlify.app/v2ray.sh) --zh
 ```
-运行完后,输入 `v2ray cdn`, 输入走cdn的域名, 选择cdn代理的端口和证书生成方式, 最后生成vmess字符串。
+运行完后,输入 `v2ray cdn`, 输入走cdn的域名, 选择cdn代理的端口和证书生成方式, 选择是vmess_ws还是vless_ws
 
 ### 开启cloudflare流量代理
 去cloudflare dns设置里将云朵点亮, 变为Proxied状态, 开启cloudflare流量代理.
